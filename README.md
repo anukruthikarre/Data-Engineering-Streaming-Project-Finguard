@@ -160,4 +160,4 @@ The batch customers load runs as its own job, so it is not kept running inside t
 
 ## Skills demonstrated
 
-Real-time and batch ingestion, medallion architecture, stream-static and stream-stream joins, watermarking, windowed aggregations, Auto Loader, Lakeflow Connect (CDC-style incremental load), declarative pipelines, job orchestration, Unity Catalog, alerting, and dashboarding.
+Real-time and batch ingestion, medallion architecture, Genie Code to improve productivity, stream-static and stream-stream joins, watermarking, windowed aggregations, Auto Loader, Lakeflow Connect (CDC-style incremental load), declarative pipelines, job orchestration, Unity Catalog, alerting, and dashboarding.
