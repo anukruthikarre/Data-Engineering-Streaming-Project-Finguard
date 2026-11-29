@@ -138,7 +138,7 @@ The batch customers load runs as its own job, so it is not kept running inside t
 
 **Prerequisites:** a Databricks workspace with Unity Catalog, a Confluent Cloud Kafka cluster, a Neon Postgres database, and a Gmail app password.
 
-1. **Get the code.** `git clone https://github.com/<your-username>/Data-Engineering-Streaming-Project-Finguard.git`, then add the `Notebooks` and `pipeline` folders to Databricks as a Git folder.
+1. **Get the code.** `git clone https://github.com/anukruthikarre/Data-Engineering-Streaming-Project-Finguard.git`, then add the `Notebooks` and `pipeline` folders to Databricks as a Git folder.
 2. **Create the catalog.** Catalog `finguard` with schemas `source`, `bronze`, `silver`, `gold`, and a volume `source.fraud_watchlist`.
 3. **Store secrets.** Create the secret scope `finguard-scope` with the keys `kafka_connection_details` and `gmail_api_key`.
 4. **Load customers.** Run `postgres sql/customers_historic.sql` in Neon, then create a Lakeflow Connect ingestion pipeline `finguard_customers_ingestion` (query-based capture, primary key `customer_id`, cursor `update_timestamp`) that writes to `finguard.bronze.customers`. Later, run `customers_incremental.sql` and re-run the pipeline to test the incremental load.
